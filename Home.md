@@ -5,7 +5,7 @@ Welcome to the YOLO wiki!
 
 ### Table of Contents
 
-1. Installation of the Darknet as the Base System
+1. Installation of Darknet as the Base System
 2. Compilation with OpenCV
 3. Real-time Detection
 4. Imagery Object Recognition
