@@ -1,7 +1,7 @@
 Welcome to the YOLO wiki!
 # Installation and Use of YOLO on Linux and Raspberry Pi
 
-[comment]: <[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)>
+![alt text](https://img.icons8.com/color/96/000000/raspberry-pi.png)
 
 ### Table of Contents
 
