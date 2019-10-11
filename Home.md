@@ -205,7 +205,7 @@ Modify the *cfg/coco.data* file so as to point to the desired data:
 5 backup = backup
 ```
 
-The model also needs to be modified for training instead of testing, socfg/coco.datashould look as follows:
+The model also needs to be modified for training instead of testing, so cfg/coco.data should look as follows:
 
 ```python
 [net]
